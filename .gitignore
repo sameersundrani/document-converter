@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# MkDocs
+site/
+.cache/
+
+# Document Processing
+source_documents/*
+!source_documents/.gitkeep
+docs/converted/
+docs/content/*
+!docs/content/.pages
+
+# OS Files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Generated Config (created by setup.sh)
+mkdocs.yml
+docs/javascripts/extra.js
+docs/stylesheets/extra.css
+
+# Logs
+*.log

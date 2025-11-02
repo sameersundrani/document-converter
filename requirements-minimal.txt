@@ -1,0 +1,44 @@
+# Document Conversion Pipeline - Minimal Dependencies
+# Use this for faster installation without OCR support
+# REQUIRES Python 3.10+ (docling requirement)
+
+# ========================================
+# Core Dependencies (must be installed first for compatibility)
+# ========================================
+pydantic>=2.8.0,<3.0.0
+pydantic-core>=2.20.0,<3.0.0
+typing-extensions>=4.12.2,<5.0.0
+
+# ========================================
+# Core Document Conversion
+# ========================================
+docling>=2.0.0,<3.0.0
+docling-core>=2.0.0,<3.0.0
+docling-ibm-models>=3.0.0,<4.0.0
+docling-parse>=4.0.0,<5.0.0
+
+# ========================================
+# Static Site Generation
+# ========================================
+mkdocs>=1.5.0,<2.0.0
+mkdocs-material>=9.5.0,<10.0.0
+mkdocs-awesome-pages-plugin>=2.9.0,<3.0.0
+
+# ========================================
+# Data Processing & Tables
+# ========================================
+pandas>=2.0.0,<3.0.0
+openpyxl>=3.0.0,<4.0.0
+lxml>=4.9.0,<6.0.0
+
+# ========================================
+# Utilities
+# ========================================
+rich>=13.0.0              # Colored CLI output
+pyyaml>=6.0              # YAML parsing
+filetype>=1.2.0          # File type detection
+Markdown>=3.4            # Markdown processing
+click>=8.0               # CLI interface
+
+# Note: This minimal version excludes OCR dependencies (torch, easyocr, transformers)
+# OCR features will not work, but installation is much faster (~500MB vs ~4GB)

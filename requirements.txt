@@ -1,0 +1,55 @@
+# Document Conversion Pipeline - Python Dependencies
+# Compatible with Python 3.9+
+
+# ========================================
+# Core Dependencies (must be installed first for compatibility)
+# ========================================
+pydantic>=2.8.0,<3.0.0
+pydantic-core>=2.20.0,<3.0.0
+typing-extensions>=4.12.2,<5.0.0
+
+# ========================================
+# Core Document Conversion
+# ========================================
+docling>=2.0.0,<3.0.0
+docling-core>=2.0.0,<3.0.0
+docling-ibm-models>=3.0.0,<4.0.0
+docling-parse>=4.0.0,<5.0.0
+
+# ========================================
+# OCR & Computer Vision (Optional but Recommended)
+# ========================================
+easyocr>=1.7.0,<2.0.0
+torch>=2.0.0,<3.0.0
+transformers>=4.30.0,<5.0.0
+opencv-python-headless>=4.8.0,<5.0.0
+
+# ========================================
+# Static Site Generation
+# ========================================
+mkdocs>=1.5.0,<2.0.0
+mkdocs-material>=9.5.0,<10.0.0
+mkdocs-awesome-pages-plugin>=2.9.0,<3.0.0
+
+# ========================================
+# Data Processing & Tables
+# ========================================
+pandas>=2.0.0,<3.0.0
+openpyxl>=3.0.0,<4.0.0
+lxml>=4.9.0,<6.0.0
+
+# ========================================
+# Utilities
+# ========================================
+rich>=13.0.0              # Colored CLI output
+pyyaml>=6.0              # YAML parsing
+filetype>=1.2.0          # File type detection
+Markdown>=3.4            # Markdown processing
+click>=8.0               # CLI interface
+
+# ========================================
+# Optional: Lighter Installation
+# ========================================
+# If you want a minimal installation without OCR/ML models:
+# Comment out: easyocr, torch, transformers, opencv-python-headless
+# This reduces installation size significantly but disables OCR for scanned documents

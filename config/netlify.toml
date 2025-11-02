@@ -1,0 +1,28 @@
+# Netlify deployment configuration for MkDocs site
+# Place this file in the root of your repository
+
+[build]
+  # Build command for MkDocs
+  command = "mkdocs build"
+
+  # Directory to publish (MkDocs outputs to 'site' by default)
+  publish = "site"
+
+# Optional: Environment variables
+# [build.environment]
+#   PYTHON_VERSION = "3.11"
+
+# Optional: Redirect rules (if needed for API proxying)
+# [[redirects]]
+#   from = "/api/*"
+#   to = "https://your-api-server.com/:splat"
+#   status = 200
+#   force = true
+
+# Optional: CORS headers (if needed)
+# [[headers]]
+#   for = "/*"
+#   [headers.values]
+#     Access-Control-Allow-Origin = "*"
+#     Access-Control-Allow-Methods = "GET, POST, PUT, DELETE, OPTIONS"
+#     Access-Control-Allow-Headers = "Content-Type, Authorization"

@@ -1,0 +1,113 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║     📚 Document Converter Pipeline v1.0                      ║
+║     Turn Documents into Searchable Websites                   ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+🚀 QUICK START (3 Steps):
+
+1. Run the interactive setup:
+   ./setup.sh
+
+2. Add your documents:
+   cp /path/to/your/*.pdf source_documents/
+
+3. Run the pipeline:
+   ./run.sh
+
+
+📖 DOCUMENTATION:
+
+• README_DIST.md      - Complete guide (START HERE!)
+• QUICKSTART.md       - 5-minute setup guide
+• EXAMPLE_WORKFLOW.md - Step-by-step walkthrough
+• TROUBLESHOOTING.md  - Common issues & solutions
+
+
+✨ NEW FEATURES IN v1.0:
+
+✅ Interactive Setup
+   - Custom site naming
+   - 6 professional color themes
+   - Optional Flowise chatbot integration
+
+✅ Smart Python Detection
+   - Automatically finds Python 3.10+
+   - Clear upgrade instructions if needed
+
+✅ Chatbot Integration
+   - Optional Flowise AI chatbot
+   - Document Q&A capability
+   - Netlify-ready deployment
+
+
+📋 REQUIREMENTS:
+
+• Python 3.10+ (3.11 or 3.12 recommended)
+• 4GB+ RAM (minimal install: 500MB)
+• Internet connection (for setup)
+
+
+⚠️  PYTHON 3.10+ REQUIRED:
+
+If you have Python 3.9 or older, see: PYTHON_UPGRADE.md
+
+
+🎯 WHAT YOU'LL GET:
+
+After running the pipeline:
+• Beautiful Material Design website
+• Full-text search across all documents
+• Mobile-responsive interface
+• Dark mode support
+• Professional color themes
+• Tables extracted as CSV
+• Ready to deploy (Netlify/GitHub Pages)
+
+
+📁 PROJECT STRUCTURE:
+
+document-converter-v1.0/
+├── setup.sh          ⭐ Run this first!
+├── run.sh            ⭐ Then run this!
+├── scripts/          - Conversion scripts
+├── docs_template/    - Template files
+├── config/           - Deployment configs
+└── examples/         - Usage examples
+
+
+🆘 NEED HELP?
+
+1. Read README_DIST.md (most comprehensive)
+2. Check TROUBLESHOOTING.md
+3. See examples/EXAMPLE_WORKFLOW.md
+4. Verify Python 3.10+ installed
+
+
+🎨 CUSTOMIZATION:
+
+The setup will ask you:
+• Site name
+• Color theme (6 options)
+• Chatbot integration (optional)
+• Installation type
+
+
+🚢 DEPLOYMENT:
+
+• Netlify (recommended)
+• GitHub Pages
+• Manual hosting
+• Any static host
+
+
+───────────────────────────────────────────────────────────────
+
+Ready? Run:  ./setup.sh
+
+Questions? Read: README_DIST.md
+
+Happy documenting! 📚
+
+───────────────────────────────────────────────────────────────
