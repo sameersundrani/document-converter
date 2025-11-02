@@ -5,7 +5,13 @@
 ║                                                               ║
 ╚═══════════════════════════════════════════════════════════════╝
 
-🚀 QUICK START (3 Steps):
+📦 GitHub: https://github.com/sameersundrani/document-converter
+
+🚀 QUICK START (4 Steps):
+
+0. Clone the repository (first time only):
+   git clone https://github.com/sameersundrani/document-converter.git
+   cd document-converter
 
 1. Run the interactive setup:
    ./setup.sh

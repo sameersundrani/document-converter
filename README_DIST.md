@@ -2,11 +2,17 @@
 
 **Production-ready pipeline for converting documents to searchable MkDocs websites**
 
+📦 **GitHub Repository**: https://github.com/sameersundrani/document-converter
+
 ---
 
 ## 🎯 Quick Start (5 Minutes)
 
 ```bash
+# 0. Clone the repository (first time only)
+git clone https://github.com/sameersundrani/document-converter.git
+cd document-converter
+
 # 1. Run interactive setup
 ./setup.sh
 
